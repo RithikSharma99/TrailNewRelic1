@@ -1,14 +1,33 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Page Title</title>
+    <meta charset="UTF-8">
+    <title>Page Title</title>
 </head>
 <body>
 
-<h1>This is a Heading</h1>
-<p>This is a paragraph.</p>
+    <h1>This is a Heading</h1>
+    <p>This is a paragraph.</p>
+
+    <script type='text/javascript'>
+        function initEmbeddedMessaging() {
+            try {
+                embeddedservice_bootstrap.settings.language = 'en_US'; 
+
+                embeddedservice_bootstrap.init(
+                    '00Ddx000004zQGa',
+                    'Knowledge_Bot',
+                    'https://newrelic-neworg--afs.sandbox.my.site.com/ESWKnowledgeBot1780389348882',
+                    {
+                        scrt2URL: 'https://newrelic-neworg--afs.sandbox.my.salesforce-scrt.com'
+                    }
+                );
+            } catch (err) {
+                console.error('Error loading Embedded Messaging: ', err);
+            }
+        };
+    </script>
+    <script type='text/javascript' src='https://newrelic-neworg--afs.sandbox.my.site.com/ESWKnowledgeBot1780389348882/assets/js/bootstrap.min.js' onload='initEmbeddedMessaging()'></script>
 
 </body>
 </html>
-
-
